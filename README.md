@@ -9,6 +9,7 @@ Listas IPTV para **TV Box y móvil Android**, priorizando España, Cataluña, pl
 | 📺 Todo: TDT + FAST + temáticos (sin cambios) | https://raw.githubusercontent.com/richtopro/espana-premium/main/todo.m3u |
 | ⭐ Esencial — canales seleccionados para TV Box | https://raw.githubusercontent.com/richtopro/espana-premium/main/esencial.m3u |
 | 🗂️ Organizada — toda la oferta por categorías | https://raw.githubusercontent.com/richtopro/espana-premium/main/organizada.m3u |
+| 🩺 Cine FAST con respuesta HTTP desde GitHub (experimental) | https://raw.githubusercontent.com/richtopro/espana-premium/main/cine-fast-accesible.m3u |
 | 🍿 Cine FAST España (Sony One y cine gratis) | https://raw.githubusercontent.com/richtopro/espana-premium/main/cine-fast-espana.m3u |
 | 🎬 Cine y series 24/7 (temática) | https://raw.githubusercontent.com/richtopro/espana-premium/main/cine-series-24-7.m3u |
 | 🇪🇸 TDT España | https://raw.githubusercontent.com/richtopro/espana-premium/main/lista.m3u |
@@ -19,6 +20,15 @@ Listas IPTV para **TV Box y móvil Android**, priorizando España, Cataluña, pl
 | Plex TV | https://raw.githubusercontent.com/richtopro/espana-premium/main/plex.m3u |
 
 **Importante:** una lista estará disponible solo después de su primera generación correcta con GitHub Actions.
+
+## Diagnóstico automático FAST
+
+El script `comprobar_cine_fast.py` revisa diariamente la respuesta HTTP de los canales de `cine-fast-espana.m3u`, sin descargar películas ni modificar las listas principales. Produce:
+
+- [`salud-cine-fast.json`](salud-cine-fast.json): estado por canal, sin incluir las URL con tokens.
+- `cine-fast-accesible.m3u`: selección de aquellos que respondieron desde los servidores de GitHub. **No es una garantía de que se vean en Android ni de que el audio esté en español.** Si un proveedor bloquea GitHub pero funciona desde España, podría quedar fuera de esta lista auxiliar.
+
+La lista principal `todo.m3u` y `cine-fast-espana.m3u` mantienen todos sus canales. No se elimina ninguna señal por errores de red o geobloqueos.
 
 ## Listas v4 para Android TV
 
@@ -57,6 +67,7 @@ Las películas y series bajo demanda requieren habitualmente las aplicaciones of
 | --- | --- |
 | `actualizar.py` | `lista.m3u`, `cataluna.m3u`, `estado.json` |
 | `actualizar_fast.py` | `pluto.m3u`, `plex.m3u`, `samsung.m3u`, `fast.m3u`, `todo.m3u`, `estado-fast.json` |
+| `comprobar_cine_fast.py` | `salud-cine-fast.json`, `cine-fast-accesible.m3u` |
 | `cine_fast_espana.py` | `cine-fast-espana.m3u`, `estado-cine-fast.json` |
 | `organizar.py` | `organizada.m3u`, `esencial.m3u`, `estado-v4.json` |
 | `actualizar_247.py` | `cine-series-24-7.m3u`, `estado-24-7.json` y amplía `todo.m3u` |
