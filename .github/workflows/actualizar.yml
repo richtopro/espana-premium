@@ -31,6 +31,8 @@ jobs:
         run: python actualizar_247.py
       - name: Crear listas organizadas para Android TV
         run: python organizar.py
+      - name: Crear selección de cine FAST España
+        run: python cine_fast_espana.py
       - name: Publicar cambios
         run: |
           git config user.name "github-actions[bot]"
