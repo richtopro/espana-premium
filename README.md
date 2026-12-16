@@ -1,4 +1,4 @@
-# IPTV España Premium 3.0 🇪🇸
+# IPTV España Premium 4.0 🇪🇸
 
 Listas IPTV para **TV Box y móvil Android**, priorizando España, Cataluña, plataformas FAST y canales temáticos de cine y series. No alojamos vídeo, no extraemos DRM y no distribuimos contenidos de Netflix o Prime Video de pago.
 
@@ -6,7 +6,9 @@ Listas IPTV para **TV Box y móvil Android**, priorizando España, Cataluña, pl
 
 | Lista | URL |
 | --- | --- |
-| 📺 Todo: TDT + FAST + temáticos | https://raw.githubusercontent.com/richtopro/espana-premium/main/todo.m3u |
+| 📺 Todo: TDT + FAST + temáticos (sin cambios) | https://raw.githubusercontent.com/richtopro/espana-premium/main/todo.m3u |
+| ⭐ Esencial — canales seleccionados para TV Box | https://raw.githubusercontent.com/richtopro/espana-premium/main/esencial.m3u |
+| 🗂️ Organizada — toda la oferta por categorías | https://raw.githubusercontent.com/richtopro/espana-premium/main/organizada.m3u |
 | 🎬 Cine y series 24/7 (temática) | https://raw.githubusercontent.com/richtopro/espana-premium/main/cine-series-24-7.m3u |
 | 🇪🇸 TDT España | https://raw.githubusercontent.com/richtopro/espana-premium/main/lista.m3u |
 | 🟨 Cataluña | https://raw.githubusercontent.com/richtopro/espana-premium/main/cataluna.m3u |
@@ -16,6 +18,14 @@ Listas IPTV para **TV Box y móvil Android**, priorizando España, Cataluña, pl
 | Plex TV | https://raw.githubusercontent.com/richtopro/espana-premium/main/plex.m3u |
 
 **Importante:** una lista estará disponible solo después de su primera generación correcta con GitHub Actions.
+
+## Listas v4 para Android TV
+
+- **organizada.m3u**: reagrupa los canales existentes poniendo Cataluña y España primero, las plataformas FAST después y los temáticos latinoamericanos al final. No cambia la URL histórica `todo.m3u`.
+- **esencial.m3u**: selección conservadora de canales generalistas y públicos destacados. Evita variantes repetidas por nombre en esta lista corta; no es una lista de canales previamente comprobados.
+- **estado-v4.json**: contador por grupo y fecha de generación.
+
+La categoría FAST identifica la fuente, **no garantiza que el audio esté en español**. Tampoco se verifican streaming ni calidad en tiempo real.
 
 ## Cine y series en español 24/7
 
@@ -31,7 +41,7 @@ Las películas y series bajo demanda requieren habitualmente las aplicaciones of
 
 1. Abrir **TiviMate** (TV Box) o **Televizo** (móvil).
 2. Seleccionar *Añadir lista M3U por URL*.
-3. Copiar `todo.m3u` para todo, o `cine-series-24-7.m3u` si buscas solo cine y series.
+3. Copiar `organizada.m3u` para todo bien agrupado, `esencial.m3u` para una lista corta o `todo.m3u` para conservar exactamente la URL de siempre.
 4. Activar la actualización de lista en el reproductor.
 
 ## Actualización automática
@@ -42,6 +52,7 @@ Las películas y series bajo demanda requieren habitualmente las aplicaciones of
 | --- | --- |
 | `actualizar.py` | `lista.m3u`, `cataluna.m3u`, `estado.json` |
 | `actualizar_fast.py` | `pluto.m3u`, `plex.m3u`, `samsung.m3u`, `fast.m3u`, `todo.m3u`, `estado-fast.json` |
+| `organizar.py` | `organizada.m3u`, `esencial.m3u`, `estado-v4.json` |
 | `actualizar_247.py` | `cine-series-24-7.m3u`, `estado-24-7.json` y amplía `todo.m3u` |
 
 Las fuentes FAST de España provienen de [BuddyChewChew/app-m3u-generator](https://github.com/BuddyChewChew/app-m3u-generator); TDT de [TDTChannels](https://github.com/LaQuay/TDTChannels) y [iptv-org](https://github.com/iptv-org/iptv).
