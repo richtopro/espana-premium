@@ -9,6 +9,7 @@ Listas IPTV para **TV Box y móvil Android**, priorizando España, Cataluña, pl
 | 📺 Todo: TDT + FAST + temáticos (sin cambios) | https://raw.githubusercontent.com/richtopro/espana-premium/main/todo.m3u |
 | ⭐ Esencial — canales seleccionados para TV Box | https://raw.githubusercontent.com/richtopro/espana-premium/main/esencial.m3u |
 | 🗂️ Organizada — toda la oferta por categorías | https://raw.githubusercontent.com/richtopro/espana-premium/main/organizada.m3u |
+| 🍿 Cine FAST España (Sony One y cine gratis) | https://raw.githubusercontent.com/richtopro/espana-premium/main/cine-fast-espana.m3u |
 | 🎬 Cine y series 24/7 (temática) | https://raw.githubusercontent.com/richtopro/espana-premium/main/cine-series-24-7.m3u |
 | 🇪🇸 TDT España | https://raw.githubusercontent.com/richtopro/espana-premium/main/lista.m3u |
 | 🟨 Cataluña | https://raw.githubusercontent.com/richtopro/espana-premium/main/cataluna.m3u |
@@ -33,6 +34,10 @@ El script `actualizar_247.py` filtra por nombres y categorías señales gratuita
 
 Las fuentes latinoamericanas se añaden para ampliar las opciones en castellano, aunque el idioma de audio, la emisión continua, los derechos y la reproducción **no se verifican individualmente**; pueden aparecer canales restringidos, duplicados por nombre con diferentes URLs o canales que cambien su programación. «24/7» es una categoría editorial, no una garantía de emisión continua.
 
+## Selección Sony One y cine FAST España
+
+`cine_fast_espana.py` genera `cine-fast-espana.m3u` y `estado-cine-fast.json` seleccionando los canales públicos ya indexados de Sony One, Rakuten, BBC Series y otros. **No son canales extraídos de Amazon Prime Video ni de Netflix**: algunos nombres coinciden con la oferta gratuita de Amazon porque estos canales FAST se distribuyen en distintas plataformas. La reproducción y el acceso regional no están garantizados. No añade señales protegidas ni usa credenciales. Esta es una lista separada; `todo.m3u` sigue intacta.
+
 ## VOD
 
 Las películas y series bajo demanda requieren habitualmente las aplicaciones oficiales: consulta [VOD.md](VOD.md). No se incluyen catálogos pirateados ni flujos privados de Netflix o Amazon.
@@ -52,6 +57,7 @@ Las películas y series bajo demanda requieren habitualmente las aplicaciones of
 | --- | --- |
 | `actualizar.py` | `lista.m3u`, `cataluna.m3u`, `estado.json` |
 | `actualizar_fast.py` | `pluto.m3u`, `plex.m3u`, `samsung.m3u`, `fast.m3u`, `todo.m3u`, `estado-fast.json` |
+| `cine_fast_espana.py` | `cine-fast-espana.m3u`, `estado-cine-fast.json` |
 | `organizar.py` | `organizada.m3u`, `esencial.m3u`, `estado-v4.json` |
 | `actualizar_247.py` | `cine-series-24-7.m3u`, `estado-24-7.json` y amplía `todo.m3u` |
 
