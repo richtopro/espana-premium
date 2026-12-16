@@ -1,43 +1,49 @@
-# IPTV España Premium 2.0 🇪🇸
+# IPTV España Premium 3.0 🇪🇸
 
-Listas IPTV para **TV Box y móvil Android**, priorizando España, Cataluña y canales FAST gratuitos. El repositorio **no aloja ni retransmite vídeo**.
+Listas IPTV para **TV Box y móvil Android**, priorizando España, Cataluña, plataformas FAST y canales temáticos de cine y series. No alojamos vídeo, no extraemos DRM y no distribuimos contenidos de Netflix o Prime Video de pago.
 
 ## Listas para reproducir
 
 | Lista | URL |
 | --- | --- |
-| 📺 Todo: TDT + FAST | https://raw.githubusercontent.com/richtopro/espana-premium/main/todo.m3u |
+| 📺 Todo: TDT + FAST + temáticos | https://raw.githubusercontent.com/richtopro/espana-premium/main/todo.m3u |
+| 🎬 Cine y series 24/7 (temática) | https://raw.githubusercontent.com/richtopro/espana-premium/main/cine-series-24-7.m3u |
 | 🇪🇸 TDT España | https://raw.githubusercontent.com/richtopro/espana-premium/main/lista.m3u |
 | 🟨 Cataluña | https://raw.githubusercontent.com/richtopro/espana-premium/main/cataluna.m3u |
-| 🎬 FAST conjunto | https://raw.githubusercontent.com/richtopro/espana-premium/main/fast.m3u |
-| Pluto TV España | https://raw.githubusercontent.com/richtopro/espana-premium/main/pluto.m3u |
-| Samsung TV Plus España | https://raw.githubusercontent.com/richtopro/espana-premium/main/samsung.m3u |
-| Plex TV España | https://raw.githubusercontent.com/richtopro/espana-premium/main/plex.m3u |
+| 🌐 FAST España | https://raw.githubusercontent.com/richtopro/espana-premium/main/fast.m3u |
+| Pluto TV | https://raw.githubusercontent.com/richtopro/espana-premium/main/pluto.m3u |
+| Samsung TV Plus | https://raw.githubusercontent.com/richtopro/espana-premium/main/samsung.m3u |
+| Plex TV | https://raw.githubusercontent.com/richtopro/espana-premium/main/plex.m3u |
 
-**Importante:** los archivos M3U solo existen después de completar correctamente la primera ejecución de GitHub Actions. No se garantiza que todos los canales reproduzcan: algunos servicios tienen restricciones regionales, publicidad obligatoria o limitaciones de sus aplicaciones.
+**Importante:** una lista estará disponible solo después de su primera generación correcta con GitHub Actions.
 
-## VOD: películas y series bajo demanda
+## Cine y series en español 24/7
 
-Ver [VOD.md](VOD.md) para acceso oficial gratuito a RTVE Play, 3Cat, Pluto TV, Plex, Rakuten TV y ARTE. **No se confunden canales FAST con películas VOD**: para un catálogo bajo demanda normalmente es necesario utilizar la aplicación oficial del servicio.
+El script `actualizar_247.py` filtra por nombres y categorías señales gratuitas de las listas FAST españolas, de la lista TDT española y de las listas públicas de México, Argentina y Colombia publicadas por [iptv-org](https://github.com/iptv-org/iptv). Las agrupa en **Cine**, **Series**, **Acción y suspense**, **Comedia** y **Documentales**.
 
-## Instalar en Android / TV Box
+Las fuentes latinoamericanas se añaden para ampliar las opciones en castellano, aunque el idioma de audio, la emisión continua, los derechos y la reproducción **no se verifican individualmente**; pueden aparecer canales restringidos, duplicados por nombre con diferentes URLs o canales que cambien su programación. «24/7» es una categoría editorial, no una garantía de emisión continua.
+
+## VOD
+
+Las películas y series bajo demanda requieren habitualmente las aplicaciones oficiales: consulta [VOD.md](VOD.md). No se incluyen catálogos pirateados ni flujos privados de Netflix o Amazon.
+
+## Android y TV Box
 
 1. Abrir **TiviMate** (TV Box) o **Televizo** (móvil).
 2. Seleccionar *Añadir lista M3U por URL*.
-3. Pegar uno de los enlaces indicados arriba.
-4. Activar la actualización de la lista en los ajustes del reproductor.
+3. Copiar `todo.m3u` para todo, o `cine-series-24-7.m3u` si buscas solo cine y series.
+4. Activar la actualización de lista en el reproductor.
 
-## Generación diaria
+## Actualización automática
 
-La tarea `.github/workflows/actualizar.yml` se ejecuta cada día a las **04:17 UTC** o manualmente en **Actions → Actualizar listas IPTV → Run workflow**.
+**Actions → Actualizar listas IPTV → Run workflow** para la primera ejecución o para actualizar manualmente. El workflow se ejecuta diariamente a las 04:17 UTC; GitHub puede retrasar o suspender ejecuciones programadas.
 
-- `actualizar.py` construye `lista.m3u`, `cataluna.m3u`, `estado.json` desde [TDTChannels](https://github.com/LaQuay/TDTChannels) y [iptv-org](https://github.com/iptv-org/iptv).
-- `actualizar_fast.py` construye `fast.m3u`, `pluto.m3u`, `samsung.m3u`, `plex.m3u`, `todo.m3u` y `estado-fast.json` a partir de las listas regionales de [BuddyChewChew/app-m3u-generator](https://github.com/BuddyChewChew/app-m3u-generator).
-- Se priorizan las fuentes anteriores en orden y se eliminan URLs repetidas; los metadatos de logotipo se conservan cuando están presentes.
-- Si todas las fuentes FAST fallan, se mantienen los archivos FAST anteriores y el workflow puede continuar. Si todas las fuentes TDT fallan, el workflow se detiene para conservar la última lista publicada.
+| Script | Resultado |
+| --- | --- |
+| `actualizar.py` | `lista.m3u`, `cataluna.m3u`, `estado.json` |
+| `actualizar_fast.py` | `pluto.m3u`, `plex.m3u`, `samsung.m3u`, `fast.m3u`, `todo.m3u`, `estado-fast.json` |
+| `actualizar_247.py` | `cine-series-24-7.m3u`, `estado-24-7.json` y amplía `todo.m3u` |
 
-## Advertencias
+Las fuentes FAST de España provienen de [BuddyChewChew/app-m3u-generator](https://github.com/BuddyChewChew/app-m3u-generator); TDT de [TDTChannels](https://github.com/LaQuay/TDTChannels) y [iptv-org](https://github.com/iptv-org/iptv).
 
-Este proyecto no incluye canales premium de pago, claves DRM ni mecanismos para saltarse protección de contenido. Las listas de terceros pueden utilizar proxies comunitarios y no están garantizadas; comprueba las condiciones de uso de cada plataforma antes de reproducirlas o redistribuirlas.
-
-Las plataformas pueden cambiar sus APIs, restringir el acceso por país o exigir sus propias aplicaciones. El mantenimiento depende de sus proveedores y de GitHub Actions. El EPG no está garantizado para todos los canales.
+Cada fuente externa tiene sus propias licencias, restricciones regionales y condiciones de uso. Su reproducción o redistribución no está garantizada.
