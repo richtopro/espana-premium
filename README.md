@@ -1,50 +1,43 @@
-# IPTV España Premium 🇪🇸
+# IPTV España Premium 2.0 🇪🇸
 
-Lista personalizada de **emisiones públicas** para TV Box y móvil Android, con preferencia por España y Cataluña.
+Listas IPTV para **TV Box y móvil Android**, priorizando España, Cataluña y canales FAST gratuitos. El repositorio **no aloja ni retransmite vídeo**.
 
-> **Importante:** este repositorio **no aloja ni retransmite contenido audiovisual**. Genera índices M3U a partir de fuentes externas. El acceso a cada emisión depende de la disponibilidad, las condiciones de uso del proveedor y las restricciones geográficas. No incluye canales de pago sin autorización.
+## Listas para reproducir
 
-## Enlaces de reproducción
+| Lista | URL |
+| --- | --- |
+| 📺 Todo: TDT + FAST | https://raw.githubusercontent.com/richtopro/espana-premium/main/todo.m3u |
+| 🇪🇸 TDT España | https://raw.githubusercontent.com/richtopro/espana-premium/main/lista.m3u |
+| 🟨 Cataluña | https://raw.githubusercontent.com/richtopro/espana-premium/main/cataluna.m3u |
+| 🎬 FAST conjunto | https://raw.githubusercontent.com/richtopro/espana-premium/main/fast.m3u |
+| Pluto TV España | https://raw.githubusercontent.com/richtopro/espana-premium/main/pluto.m3u |
+| Samsung TV Plus España | https://raw.githubusercontent.com/richtopro/espana-premium/main/samsung.m3u |
+| Plex TV España | https://raw.githubusercontent.com/richtopro/espana-premium/main/plex.m3u |
 
-**Lista principal — España y Cataluña**
+**Importante:** los archivos M3U solo existen después de completar correctamente la primera ejecución de GitHub Actions. No se garantiza que todos los canales reproduzcan: algunos servicios tienen restricciones regionales, publicidad obligatoria o limitaciones de sus aplicaciones.
 
-```text
-https://raw.githubusercontent.com/richtopro/espana-premium/main/lista.m3u
-```
+## VOD: películas y series bajo demanda
 
-**Lista específica — Cataluña**
+Ver [VOD.md](VOD.md) para acceso oficial gratuito a RTVE Play, 3Cat, Pluto TV, Plex, Rakuten TV y ARTE. **No se confunden canales FAST con películas VOD**: para un catálogo bajo demanda normalmente es necesario utilizar la aplicación oficial del servicio.
 
-```text
-https://raw.githubusercontent.com/richtopro/espana-premium/main/cataluna.m3u
-```
+## Instalar en Android / TV Box
 
-Estos enlaces empiezan a funcionar cuando se ejecuta con éxito el workflow por primera vez.
+1. Abrir **TiviMate** (TV Box) o **Televizo** (móvil).
+2. Seleccionar *Añadir lista M3U por URL*.
+3. Pegar uno de los enlaces indicados arriba.
+4. Activar la actualización de la lista en los ajustes del reproductor.
 
-## Instalación
+## Generación diaria
 
-En **TiviMate** (TV Box) o **Televizo** (móvil), selecciona *Añadir lista de reproducción por URL* y pega uno de los enlaces anteriores.
+La tarea `.github/workflows/actualizar.yml` se ejecuta cada día a las **04:17 UTC** o manualmente en **Actions → Actualizar listas IPTV → Run workflow**.
 
-## Actualización automática
+- `actualizar.py` construye `lista.m3u`, `cataluna.m3u`, `estado.json` desde [TDTChannels](https://github.com/LaQuay/TDTChannels) y [iptv-org](https://github.com/iptv-org/iptv).
+- `actualizar_fast.py` construye `fast.m3u`, `pluto.m3u`, `samsung.m3u`, `plex.m3u`, `todo.m3u` y `estado-fast.json` a partir de las listas regionales de [BuddyChewChew/app-m3u-generator](https://github.com/BuddyChewChew/app-m3u-generator).
+- Se priorizan las fuentes anteriores en orden y se eliminan URLs repetidas; los metadatos de logotipo se conservan cuando están presentes.
+- Si todas las fuentes FAST fallan, se mantienen los archivos FAST anteriores y el workflow puede continuar. Si todas las fuentes TDT fallan, el workflow se detiene para conservar la última lista publicada.
 
-El workflow `.github/workflows/actualizar.yml` ejecuta `python actualizar.py` diariamente (04:17 UTC), y también permite ejecución manual desde **Actions → Actualizar listas IPTV → Run workflow**.
+## Advertencias
 
-Si GitHub no ejecuta el workflow programado, se puede lanzar manualmente. GitHub puede retrasar o desactivar tareas programadas bajo determinadas condiciones.
+Este proyecto no incluye canales premium de pago, claves DRM ni mecanismos para saltarse protección de contenido. Las listas de terceros pueden utilizar proxies comunitarios y no están garantizadas; comprueba las condiciones de uso de cada plataforma antes de reproducirlas o redistribuirlas.
 
-## Fuentes
-
-- [TDTChannels](https://github.com/LaQuay/TDTChannels) — [Lista TV](https://www.tdtchannels.com/lists/tv.m3u8)
-- [iptv-org España](https://github.com/iptv-org/iptv) — [M3U España](https://iptv-org.github.io/iptv/countries/es.m3u)
-- [iptv-org Cataluña](https://github.com/iptv-org/iptv) — [M3U Cataluña](https://iptv-org.github.io/iptv/subdivisions/es-ct.m3u)
-
-La reutilización de datos y el uso de los servicios originales están sujetos a sus licencias y condiciones de uso. Si una fuente prohíbe su redistribución, debe retirarse del generador.
-
-## Diseño
-
-- Prioridad a TDTChannels cuando aparece un nombre de canal en varias fuentes.
-- Conserva metadatos y cabeceras compatibles, incluidos logotipos cuando el origen los facilita.
-- Elimina duplicados por nombre normalizado y URL exacta.
-- Agrupa por temática y destaca Cataluña.
-- Genera `estado.json` con recuentos y posibles errores.
-- Si todas las fuentes fallan, se preservan los archivos publicados previamente.
-
-**Limitaciones:** no comprueba que cada stream reproduzca vídeo y la clasificación es aproximada. No se garantiza HD, Full HD ni una guía EPG universal.
+Las plataformas pueden cambiar sus APIs, restringir el acceso por país o exigir sus propias aplicaciones. El mantenimiento depende de sus proveedores y de GitHub Actions. El EPG no está garantizado para todos los canales.
