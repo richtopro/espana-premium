@@ -29,6 +29,8 @@ jobs:
         run: python actualizar_fast.py
       - name: Generar cine y series 24-7
         run: python actualizar_247.py
+      - name: Crear listas organizadas para Android TV
+        run: python organizar.py
       - name: Publicar cambios
         run: |
           git config user.name "github-actions[bot]"
