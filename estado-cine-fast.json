@@ -1,5 +1,5 @@
 {
-  "updated_at_utc": "2026-12-16T19:08:15.812Z",
+  "updated_at_utc": "2026-12-16T20:57:58.984232+00:00",
   "total": 25,
   "groups": {
     "01 | Sony One · España": 6,
@@ -33,5 +33,5 @@
     "RTVE La Promesa",
     "RTVE Somos Cine"
   ],
-  "note": "Lista temática basada en fuentes FAST españolas; no implica prueba de reproducción ni contenido exclusivo de Amazon."
+  "note": "La presencia de canales en un índice no implica que funcionen en cada TV Box, sean emisiones propias de Amazon o estén disponibles 24/7."
 }

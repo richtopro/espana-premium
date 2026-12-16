@@ -1,0 +1,135 @@
+{
+  "checked_at_utc": "2026-12-16T20:58:03.628192+00:00",
+  "total": 25,
+  "http_accessible": 25,
+  "needs_review": 0,
+  "not_accessible_from_github": 0,
+  "results": [
+    {
+      "name": "Sony One Hits Acción",
+      "state": "http_accesible",
+      "http": 206
+    },
+    {
+      "name": "Sony One Hits Comedia",
+      "state": "http_accesible",
+      "http": 206
+    },
+    {
+      "name": "Sony One Series Comedia",
+      "state": "http_accesible",
+      "http": 206
+    },
+    {
+      "name": "Sony One Shark Tank",
+      "state": "http_accesible",
+      "http": 206
+    },
+    {
+      "name": "Sony One The Blacklist",
+      "state": "http_accesible",
+      "http": 206
+    },
+    {
+      "name": "Sony One Éxitos",
+      "state": "http_accesible",
+      "http": 206
+    },
+    {
+      "name": "MyTime Movie Network (Spain) (1080p)",
+      "state": "http_accesible",
+      "http": 206
+    },
+    {
+      "name": "Acción - Rakuten TV",
+      "state": "http_accesible",
+      "http": 200
+    },
+    {
+      "name": "Cine Español - Rakuten TV",
+      "state": "http_accesible",
+      "http": 200
+    },
+    {
+      "name": "Cines Verdi TV",
+      "state": "http_accesible",
+      "http": 206
+    },
+    {
+      "name": "Comedia - Rakuten TV",
+      "state": "http_accesible",
+      "http": 200
+    },
+    {
+      "name": "MyTime Movie Network",
+      "state": "http_accesible",
+      "http": 200
+    },
+    {
+      "name": "Películas de Drama - Rakuten TV",
+      "state": "http_accesible",
+      "http": 200
+    },
+    {
+      "name": "Películas Románticas - Rakuten TV",
+      "state": "http_accesible",
+      "http": 200
+    },
+    {
+      "name": "Películas Top - Rakuten TV",
+      "state": "http_accesible",
+      "http": 200
+    },
+    {
+      "name": "Sci-Fi - Rakuten TV",
+      "state": "http_accesible",
+      "http": 200
+    },
+    {
+      "name": "Thrillers - Rakuten TV",
+      "state": "http_accesible",
+      "http": 200
+    },
+    {
+      "name": "Cuéntame (RTVE)",
+      "state": "http_accesible",
+      "http": 200
+    },
+    {
+      "name": "La Promesa (RTVE)",
+      "state": "http_accesible",
+      "http": 200
+    },
+    {
+      "name": "Somos Cine (RTVE)",
+      "state": "http_accesible",
+      "http": 200
+    },
+    {
+      "name": "BBC Series",
+      "state": "http_accesible",
+      "http": 200
+    },
+    {
+      "name": "Crimen - Rakuten TV",
+      "state": "http_accesible",
+      "http": 200
+    },
+    {
+      "name": "Cuéntame cómo pasó",
+      "state": "http_accesible",
+      "http": 206
+    },
+    {
+      "name": "RTVE La Promesa",
+      "state": "http_accesible",
+      "http": 200
+    },
+    {
+      "name": "RTVE Somos Cine",
+      "state": "http_accesible",
+      "http": 200
+    }
+  ],
+  "limitations": "Solo comprueba respuesta HTTP desde GitHub Actions. No verifica imagen, audio, idioma, reproducción en Android ni derechos de uso. Un fallo desde GitHub no demuestra que el canal falle desde España."
+}
