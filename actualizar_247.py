@@ -85,7 +85,8 @@ def main():
             continue
         seen.add(key)
         # Reutilizar información sin atribuir licencias o idiomas que no conocemos.
-        ch["category"] = f"24/7 | {theme}"
+        region = "02 | Latinoamérica" if ch["origin"] in {"México", "Argentina", "Colombia"} else "01 | España"
+        ch["category"] = f"{region} | {theme}"
         result.append(ch)
 
     result.sort(key=lambda c: (c["category"], c["name"].casefold()))
@@ -109,7 +110,9 @@ def main():
         "updated_at_utc": datetime.now(timezone.utc).isoformat(),
         "total_thematic_streams": len(result),
         "sources_considered": source_counts,
-        "categories": {name: sum(ch["category"] == "24/7 | " + name for ch in result) for name, _ in THEMES},
+        "categories": {name: sum(ch["category"].endswith(" | " + name) for ch in result) for name, _ in THEMES},
+        "regions": {"España": sum(ch["category"].startswith("01 | España") for ch in result),
+                    "Latinoamérica": sum(ch["category"].startswith("02 | Latinoamérica") for ch in result)},
         "warnings": errors,
         "limitations": "Clasificación por nombres/grupos; idioma, derechos, horario 24/7 y reproducción no verificados individualmente.",
     }
