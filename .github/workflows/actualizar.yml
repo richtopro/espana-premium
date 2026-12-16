@@ -37,3 +37,4 @@ jobs:
           if ! git diff --cached --quiet; then
             git commit -m "Actualizar canales TDT FAST y cine series 24-7"
             git push
+          fi
