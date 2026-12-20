@@ -1,12 +1,12 @@
 {
-  "updated_at_utc": "2026-12-19T04:53:14.923892+00:00",
+  "updated_at_utc": "2026-12-20T04:54:30.412515+00:00",
   "organizada": 1257,
   "esencial": 20,
   "groups": {
     "01 | Cataluña": 63,
     "02 | España · Generalistas": 404,
     "03 | España · Cine y series": 35,
-    "04 | España · Deportes": 22,
+    "04 | España · Deportes": 21,
     "05 | España · Noticias": 35,
     "06 | España · Infantil": 20,
     "07 | España · Música": 56,
@@ -14,7 +14,7 @@
     "09 | FAST · Pluto TV": 111,
     "10 | FAST · Samsung TV Plus": 194,
     "11 | FAST · Plex TV": 263,
-    "12 | Latinoamérica · Cine y series": 39
+    "12 | Latinoamérica · Cine y series": 40
   },
   "note": "La clasificación y selección son editoriales; no implican verificación de emisiones, derechos, idiomas ni disponibilidad."
 }

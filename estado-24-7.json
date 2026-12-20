@@ -1,25 +1,25 @@
 {
-  "updated_at_utc": "2026-12-19T04:53:14.852840+00:00",
-  "total_thematic_streams": 145,
+  "updated_at_utc": "2026-12-20T04:54:30.337922+00:00",
+  "total_thematic_streams": 146,
   "sources_considered": {
     "Pluto TV España": 160,
     "Samsung TV Plus España": 194,
     "Plex España": 263,
-    "TDT España": 649,
-    "México": 179,
-    "Argentina": 215,
-    "Colombia": 173
+    "TDT España": 648,
+    "México": 184,
+    "Argentina": 216,
+    "Colombia": 174
   },
   "categories": {
     "Cine": 82,
     "Series": 23,
     "Acción, suspense y terror": 14,
     "Comedia": 9,
-    "Documentales": 17
+    "Documentales": 18
   },
   "regions": {
     "España": 105,
-    "Latinoamérica": 40
+    "Latinoamérica": 41
   },
   "warnings": [],
   "limitations": "Clasificación por nombres/grupos; idioma, derechos, horario 24/7 y reproducción no verificados individualmente."
