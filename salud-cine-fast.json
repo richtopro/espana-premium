@@ -1,5 +1,5 @@
 {
-  "checked_at_utc": "2026-12-20T04:54:35.293998+00:00",
+  "checked_at_utc": "2026-12-21T05:14:21.216249+00:00",
   "total": 25,
   "http_accessible": 25,
   "needs_review": 0,
@@ -53,7 +53,7 @@
     {
       "name": "Cines Verdi TV",
       "state": "http_accesible",
-      "http": 206
+      "http": 200
     },
     {
       "name": "Comedia - Rakuten TV",
