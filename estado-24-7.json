@@ -1,14 +1,14 @@
 {
-  "updated_at_utc": "2026-12-22T05:05:04.813645+00:00",
+  "updated_at_utc": "2026-12-23T05:05:37.180191+00:00",
   "total_thematic_streams": 147,
   "sources_considered": {
-    "Pluto TV España": 161,
+    "Pluto TV España": 162,
     "Samsung TV Plus España": 194,
     "Plex España": 263,
     "TDT España": 661,
     "México": 183,
     "Argentina": 213,
-    "Colombia": 173
+    "Colombia": 172
   },
   "categories": {
     "Cine": 82,
