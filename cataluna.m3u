@@ -37,13 +37,13 @@ https://directes-tv-es.3catdirectes.cat/live-content/tem1-hls/master.m3u8
 https://directes-tv-cat.3catdirectes.cat/live-content/tem1-hls/master.m3u8
 #EXTINF:-1 tvg-logo="https://graph.facebook.com/som3Cat/picture?width=200&height=200" tvg-name="3Cat Vinagreta" group-title="01 | Cataluña y Barcelona",3Cat Vinagreta
 https://fast-tailor.3catdirectes.cat/v1/channel/vinagreta/hls.m3u8
-#EXTINF:-1 tvg-id="324.TV" tvg-logo="https://pbs.twimg.com/profile_images/1968163923477098496/blka6O_j_200x200.jpg" tvg-name="3CatInfo" group-title="01 | Cataluña y Barcelona",3CatInfo
+#EXTINF:-1 tvg-id="324.TV" tvg-logo="https://graph.facebook.com/3catinfo/picture?width=200&height=200" tvg-name="3CatInfo" group-title="01 | Cataluña y Barcelona",3CatInfo
 https://directes-tv-int.3catdirectes.cat/live-content/canal324-hls/master.m3u8
 #EXTINF:-1 tvg-id="3CatInfo.es@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/6/69/3CatInfo_logo.svg/960px-3CatInfo_logo.svg.png" group-title="01 | Cataluña y Barcelona",3CatInfo (1080p)
 https://directes-tv-int.3catdirectes.cat/live-origin/canal324-hls/master.m3u8
-#EXTINF:-1 tvg-id="324.TV" tvg-logo="https://pbs.twimg.com/profile_images/1968163923477098496/blka6O_j_200x200.jpg" tvg-name="3CatInfo" group-title="01 | Cataluña y Barcelona",3CatInfo GEO
+#EXTINF:-1 tvg-id="324.TV" tvg-logo="https://graph.facebook.com/3catinfo/picture?width=200&height=200" tvg-name="3CatInfo" group-title="01 | Cataluña y Barcelona",3CatInfo GEO
 https://directes-tv-es.3catdirectes.cat/live-content/canal324-hls/master.m3u8
-#EXTINF:-1 tvg-id="324.TV" tvg-logo="https://pbs.twimg.com/profile_images/1968163923477098496/blka6O_j_200x200.jpg" tvg-name="3CatInfo" group-title="01 | Cataluña y Barcelona",3CatInfo GEO CAT
+#EXTINF:-1 tvg-id="324.TV" tvg-logo="https://graph.facebook.com/3catinfo/picture?width=200&height=200" tvg-name="3CatInfo" group-title="01 | Cataluña y Barcelona",3CatInfo GEO CAT
 https://directes-tv-cat.3catdirectes.cat/live-content/canal324-hls/master.m3u8
 #EXTINF:-1 tvg-id="Xarxa_Televisio_BDN.TV" tvg-logo="https://pbs.twimg.com/profile_images/1993636082642976768/7YX0mFB8_200x200.jpg" tvg-name="BDN Badalona TV" group-title="01 | Cataluña y Barcelona",BDN Badalona TV
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/135.0.0.0 Safari/537.36 CrKey/1.44.191160
