@@ -21,6 +21,8 @@ https://jmp2.uk/stvp-ES3000008O8
 https://jmp2.uk/stvp-ESBC2700011AZ
 #EXTINF:-1 tvg-id="ES260000700" tvg-name="Comedia - Rakuten TV" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/ES260000700_20241022T051222SQUARE.png" group-title="02 | Cine gratis · España",Comedia - Rakuten TV
 https://jmp2.uk/stvp-ES260000700
+#EXTINF:-1 tvg-id="ESBA2200004G5" tvg-name="MyTime Movie Network" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/ESBA2200004G5_20260127T040117SQUARE.png" group-title="02 | Cine gratis · España",MyTime Movie Network
+https://jmp2.uk/stvp-ESBA2200004G5
 #EXTINF:-1 tvg-id="ES2600003UM" tvg-name="Películas de Drama - Rakuten TV" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/ES2600003UM_20260707T051011SQUARE.png" group-title="02 | Cine gratis · España",Películas de Drama - Rakuten TV
 https://jmp2.uk/stvp-ES2600003UM
 #EXTINF:-1 tvg-id="ES2600012C9" tvg-name="Películas Románticas - Rakuten TV" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/ES2600012C9_20241022T050603SQUARE.png" group-title="02 | Cine gratis · España",Películas Románticas - Rakuten TV
@@ -43,3 +45,7 @@ https://jmp2.uk/plu-60dafb9a0df1ba000758d37b.m3u8
 https://jmp2.uk/stvp-ES2600005G9
 #EXTINF:-1 tvg-id="ES400002P5" tvg-name="Cuéntame cómo pasó" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/ES400002P5_20261124T072646SQUARE.png" group-title="03 | Series y otros · España",Cuéntame cómo pasó
 https://jmp2.uk/stvp-ES400002P5
+#EXTINF:-1 tvg-id="ES3300006QL" tvg-name="RTVE La Promesa" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/ES3300006QL_20261026T043207SQUARE.png" group-title="03 | Series y otros · España",RTVE La Promesa
+https://jmp2.uk/stvp-ES3300006QL
+#EXTINF:-1 tvg-id="ES33000058B" tvg-name="RTVE Somos Cine" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/ES33000058B_20260915T035838SQUARE.png" group-title="03 | Series y otros · España",RTVE Somos Cine
+https://jmp2.uk/stvp-ES33000058B
