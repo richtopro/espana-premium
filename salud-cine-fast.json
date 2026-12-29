@@ -1,9 +1,9 @@
 {
-  "checked_at_utc": "2026-12-28T13:16:01.139130+00:00",
+  "checked_at_utc": "2026-12-29T12:40:30.569243+00:00",
   "total": 25,
-  "http_accessible": 25,
+  "http_accessible": 10,
   "needs_review": 0,
-  "not_accessible_from_github": 0,
+  "not_accessible_from_github": 15,
   "results": [
     {
       "name": "Sony One Hits Acción",
@@ -42,53 +42,53 @@
     },
     {
       "name": "Acción - Rakuten TV",
-      "state": "http_accesible",
-      "http": 200
+      "state": "no_accesible_desde_github",
+      "http": 429
     },
     {
       "name": "Cine Español - Rakuten TV",
-      "state": "http_accesible",
-      "http": 200
+      "state": "no_accesible_desde_github",
+      "http": 429
     },
     {
       "name": "Cines Verdi TV",
-      "state": "http_accesible",
-      "http": 206
+      "state": "no_accesible_desde_github",
+      "http": 429
     },
     {
       "name": "Comedia - Rakuten TV",
-      "state": "http_accesible",
-      "http": 200
+      "state": "no_accesible_desde_github",
+      "http": 429
     },
     {
       "name": "MyTime Movie Network",
-      "state": "http_accesible",
-      "http": 200
+      "state": "no_accesible_desde_github",
+      "http": 429
     },
     {
       "name": "Películas de Drama - Rakuten TV",
-      "state": "http_accesible",
-      "http": 200
+      "state": "no_accesible_desde_github",
+      "http": 429
     },
     {
       "name": "Películas Románticas - Rakuten TV",
-      "state": "http_accesible",
-      "http": 200
+      "state": "no_accesible_desde_github",
+      "http": 429
     },
     {
       "name": "Películas Top - Rakuten TV",
-      "state": "http_accesible",
-      "http": 200
+      "state": "no_accesible_desde_github",
+      "http": 429
     },
     {
       "name": "Sci-Fi - Rakuten TV",
-      "state": "http_accesible",
-      "http": 200
+      "state": "no_accesible_desde_github",
+      "http": 429
     },
     {
       "name": "Thrillers - Rakuten TV",
-      "state": "http_accesible",
-      "http": 200
+      "state": "no_accesible_desde_github",
+      "http": 429
     },
     {
       "name": "Cuéntame (RTVE)",
@@ -107,28 +107,28 @@
     },
     {
       "name": "BBC Series",
-      "state": "http_accesible",
-      "http": 200
+      "state": "no_accesible_desde_github",
+      "http": 429
     },
     {
       "name": "Crimen - Rakuten TV",
-      "state": "http_accesible",
-      "http": 200
+      "state": "no_accesible_desde_github",
+      "http": 429
     },
     {
       "name": "Cuéntame cómo pasó",
-      "state": "http_accesible",
-      "http": 206
+      "state": "no_accesible_desde_github",
+      "http": 429
     },
     {
       "name": "RTVE La Promesa",
-      "state": "http_accesible",
-      "http": 200
+      "state": "no_accesible_desde_github",
+      "http": 429
     },
     {
       "name": "RTVE Somos Cine",
-      "state": "http_accesible",
-      "http": 200
+      "state": "no_accesible_desde_github",
+      "http": 429
     }
   ],
   "limitations": "Solo comprueba respuesta HTTP desde GitHub Actions. No verifica imagen, audio, idioma, reproducción en Android ni derechos de uso. Un fallo desde GitHub no demuestra que el canal falle desde España."
