@@ -1,10 +1,10 @@
 {
-  "updated_at_utc": "2026-12-29T12:40:28.010261+00:00",
+  "updated_at_utc": "2026-12-30T11:56:49.764117+00:00",
   "platforms": {
     "Pluto TV": 162,
-    "Samsung TV Plus": 192,
+    "Samsung TV Plus": 193,
     "Plex TV": 262
   },
   "errors": [],
-  "total_fast": 616
+  "total_fast": 617
 }

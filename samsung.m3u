@@ -55,7 +55,7 @@ https://jmp2.uk/stvp-ES4800002OZ
 https://jmp2.uk/stvp-ESBD3000002GP
 #EXTINF:-1 tvg-id="ES4300001K6" tvg-name="Chicas Guapas TV" tvg-logo="https://tvpdotcomdynamiclogopeu.samsungcloud.tv/resize?url=https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/ES4300001K6_20251125T101421SQUARE.png&h=250" group-title="FAST | Samsung TV Plus",Chicas Guapas TV
 https://jmp2.uk/stvp-ES4300001K6
-#EXTINF:-1 tvg-id="ES41000054B" tvg-name="Christmas Vibes" group-title="FAST | Samsung TV Plus",Christmas Vibes
+#EXTINF:-1 tvg-id="ES41000054B" tvg-name="Christmas Vibes" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/ES41000054B_20261201T052816SQUARE.png" group-title="FAST | Samsung TV Plus",Christmas Vibes
 https://jmp2.uk/stvp-ES41000054B
 #EXTINF:-1 tvg-id="ES3000008O8" tvg-name="Cine Español - Rakuten TV" tvg-logo="https://tvpdotcomdynamiclogopeu.samsungcloud.tv/resize?url=https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/ES3000008O8_20241022T050508SQUARE.png&h=250" group-title="FAST | Samsung TV Plus",Cine Español - Rakuten TV
 https://jmp2.uk/stvp-ES3000008O8
@@ -99,6 +99,8 @@ https://jmp2.uk/stvp-ES2600005G9
 https://jmp2.uk/stvp-ES3300001MC
 #EXTINF:-1 tvg-id="ES4400005EJ" tvg-name="Cry Babies" tvg-logo="https://tvpdotcomdynamiclogopeu.samsungcloud.tv/resize?url=https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/ES4400005EJ_20251209T004308SQUARE.png&h=250" group-title="FAST | Samsung TV Plus",Cry Babies
 https://jmp2.uk/stvp-ES4400005EJ
+#EXTINF:-1 tvg-id="ES1400002CJ" tvg-name="CURIOSITY Now" tvg-logo="https://tvpdotcomdynamiclogopeu.samsungcloud.tv/resize?url=https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/ES1400002CJ_20250527T014616SQUARE.png&h=250" group-title="FAST | Samsung TV Plus",CURIOSITY Now
+https://jmp2.uk/stvp-ES1400002CJ
 #EXTINF:-1 tvg-id="ES400002P5" tvg-name="Cuéntame cómo pasó" tvg-logo="https://tvpdotcomdynamiclogopeu.samsungcloud.tv/resize?url=https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/ES400002P5_20261110T043458SQUARE.png&h=250" group-title="FAST | Samsung TV Plus",Cuéntame cómo pasó
 https://jmp2.uk/stvp-ES400002P5
 #EXTINF:-1 tvg-id="ESBA1500001C4" tvg-name="Deluxe Lounge HD" tvg-logo="https://tvpdotcomdynamiclogopeu.samsungcloud.tv/resize?url=https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/ESBA1500001C4_20260915T043012SQUARE.png&h=250" group-title="FAST | Samsung TV Plus",Deluxe Lounge HD
@@ -147,7 +149,7 @@ https://jmp2.uk/stvp-ESBC2700002LO
 https://jmp2.uk/stvp-ES1200005Z1
 #EXTINF:-1 tvg-id="ES12000024R" tvg-name="Historia y Vida" tvg-logo="https://tvpdotcomdynamiclogopeu.samsungcloud.tv/resize?url=https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/ES12000024R_20261026T043153SQUARE.png&h=250" group-title="FAST | Samsung TV Plus",Historia y Vida
 https://jmp2.uk/stvp-ES12000024R
-#EXTINF:-1 tvg-id="ES4100006L1" tvg-name="Holiday Fireplace Vibes" group-title="FAST | Samsung TV Plus",Holiday Fireplace Vibes
+#EXTINF:-1 tvg-id="ES4100006L1" tvg-name="Holiday Fireplace Vibes" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/ES4100006L1_20261201T052824SQUARE.png" group-title="FAST | Samsung TV Plus",Holiday Fireplace Vibes
 https://jmp2.uk/stvp-ES4100006L1
 #EXTINF:-1 tvg-id="ESBA3300028OE" tvg-name="iCarly" tvg-logo="https://tvpdotcomdynamiclogopeu.samsungcloud.tv/resize?url=https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/ESBA3300028OE_20241022T050631SQUARE.png&h=250" group-title="FAST | Samsung TV Plus",iCarly
 https://jmp2.uk/stvp-ESBA3300028OE
@@ -187,7 +189,7 @@ https://jmp2.uk/stvp-ES80000246
 https://jmp2.uk/stvp-ES2900002JG
 #EXTINF:-1 tvg-id="ESBC4700002TD" tvg-name="Love the Planet" tvg-logo="https://tvpdotcomdynamiclogopeu.samsungcloud.tv/resize?url=https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/ESBC4700002TD_20250722T005644SQUARE.png&h=250" group-title="FAST | Samsung TV Plus",Love the Planet
 https://jmp2.uk/stvp-ESBC4700002TD
-#EXTINF:-1 tvg-id="ES1700007B1" tvg-name="Manchester City" group-title="FAST | Samsung TV Plus",Manchester City
+#EXTINF:-1 tvg-id="ES1700007B1" tvg-name="Manchester City" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/ES1700007B1_20261208T061004SQUARE.png" group-title="FAST | Samsung TV Plus",Manchester City
 https://jmp2.uk/stvp-ES1700007B1
 #EXTINF:-1 tvg-id="ES4100001XD" tvg-name="Mark Rober TV" tvg-logo="https://tvpdotcomdynamiclogopeu.samsungcloud.tv/resize?url=https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/ES4100001XD_20251111T011941SQUARE.png&h=250" group-title="FAST | Samsung TV Plus",Mark Rober TV
 https://jmp2.uk/stvp-ES4100001XD

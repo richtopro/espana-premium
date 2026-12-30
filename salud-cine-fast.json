@@ -1,9 +1,9 @@
 {
-  "checked_at_utc": "2026-12-29T12:40:30.569243+00:00",
+  "checked_at_utc": "2026-12-30T11:56:53.470708+00:00",
   "total": 25,
-  "http_accessible": 10,
+  "http_accessible": 9,
   "needs_review": 0,
-  "not_accessible_from_github": 15,
+  "not_accessible_from_github": 16,
   "results": [
     {
       "name": "Sony One Hits Acción",
@@ -32,8 +32,8 @@
     },
     {
       "name": "Sony One Éxitos",
-      "state": "http_accesible",
-      "http": 206
+      "state": "no_accesible_desde_github",
+      "http": 429
     },
     {
       "name": "MyTime Movie Network (Spain) (1080p)",
