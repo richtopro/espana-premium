@@ -1,7 +1,7 @@
 {
-  "checked_at_utc": "2026-12-31T12:25:06.145970+00:00",
-  "total": 25,
-  "http_accessible": 9,
+  "checked_at_utc": "2027-01-01T12:53:35.879943+00:00",
+  "total": 27,
+  "http_accessible": 11,
   "needs_review": 0,
   "not_accessible_from_github": 16,
   "results": [
@@ -97,6 +97,16 @@
     },
     {
       "name": "La Promesa (RTVE)",
+      "state": "http_accesible",
+      "http": 200
+    },
+    {
+      "name": "RTVE La Promesa (1080p) [Geo-blocked]",
+      "state": "http_accesible",
+      "http": 200
+    },
+    {
+      "name": "RTVE Somos Cine (1080p) [Geo-blocked]",
       "state": "http_accesible",
       "http": 200
     },

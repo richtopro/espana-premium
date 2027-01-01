@@ -1,10 +1,10 @@
 {
-  "updated_at_utc": "2026-12-31T12:25:03.860169+00:00",
-  "total": 25,
+  "updated_at_utc": "2027-01-01T12:53:33.536030+00:00",
+  "total": 27,
   "groups": {
     "01 | Sony One · España": 6,
     "02 | Cine gratis · España": 11,
-    "03 | Series y otros · España": 8
+    "03 | Series y otros · España": 10
   },
   "channels": [
     "Sony One Hits Acción",
@@ -26,6 +26,8 @@
     "Thrillers - Rakuten TV",
     "Cuéntame (RTVE)",
     "La Promesa (RTVE)",
+    "RTVE La Promesa (1080p) [Geo-blocked]",
+    "RTVE Somos Cine (1080p) [Geo-blocked]",
     "Somos Cine (RTVE)",
     "BBC Series",
     "Crimen - Rakuten TV",
